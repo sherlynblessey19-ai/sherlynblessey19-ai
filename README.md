@@ -1,6 +1,6 @@
 # 👋 Hey, I'm Sherlyn!
 
-### 🎓 Third-Year Arts & Science Student | AI & ML Enthusiast
+AI & ML Enthusiast
 
 Welcome to my GitHub space! 🚀
 
