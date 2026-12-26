@@ -21,7 +21,7 @@ My interests include Machine Learning, Computer Vision, Deep Learning and Edge C
 
 ### 🛠️ Technologies & Tools
 
-- **Programming:** Python
+- **Programming:** Exploring Python
 - **Version Control:** Git & GitHub
 - **Technical Interests:** AI/ML, Computer Vision, Edge AI
 
@@ -35,37 +35,20 @@ My interests include Machine Learning, Computer Vision, Deep Learning and Edge C
 
 ---
 
-# 🎓 Certifications & Professional Training
+## 🎓 Certifications & Professional Training
 
-A collection of certifications, technical courses and professional training experiences reflecting my learning journey in Artificial Intelligence, Machine Learning and related technologies.
-
-### 🤖 Artificial Intelligence & Machine Learning
-
-| Certification / Programme | Organization |
-|---|---|
+| Certification / Programme                                                | Organization                                              |
+| ------------------------------------------------------------------------ | --------------------------------------------------------- |
 | 5-Day Internship Programme on Artificial Intelligence & Machine Learning | IIT Palakkad Technology Innovation Hub Foundation (IPTIF) |
-| Introduction to Generative AI Studio | Google Cloud |
-| Using AI to Transform Search | Infosys Springboard |
-| Ethical AI | Infosys |
-| AI for Beginners | Issuer to be confirmed |
-| Introduction to Natural Language Processing | Infosys Springboard |
+| Introduction to Generative AI Studio                                     | Google Cloud                                              |
+| Using AI to Transform Search                                             | Infosys Springboard                                       |
+| Ethical AI                                                               | Infosys                                                   |
+| Introduction to Natural Language Processing                              | Infosys Springboard                                       |
 
-### 📊 Data Analytics & Technical Skills
-
-| Certification | Organization |
-|---|---|
-| Data Analytics Proficiency Assessment | Beep Learning |
-| Cognitive Skills Enhancement – II | Issuer to be confirmed |
-
-### 📚 Learning Highlights
-
-**AI for Beginners**
-- Built a foundation in Artificial Intelligence concepts.
-- Understood the importance of data in AI.
-- Explored how AI is transforming different industries.
-- Learned introductory concepts of ethical AI.
+### 📚 Internship Highlights
 
 **IIT Palakkad – AI & ML Internship**
+
 - Explored AI and ML fundamentals.
 - Learned about data preprocessing.
 - Gained exposure to model development and evaluation.
@@ -90,8 +73,9 @@ Curious mind. Creative thinker. Passionate about technology and always excited t
 ### 🤝 Let's Connect
 
 - **GitHub:** [@sherlynblessey19-ai](https://github.com/sherlynblessey19-ai)
-- **LinkedIn:** [Add your LinkedIn profile URL]
+- **LinkedIn:** [www\.linkedin.com/in/sherlyn-blessey-3460bb318]
 
 ---
 
 ⭐ *Exploring intelligence. Building ideas. Creating impact.*
+
